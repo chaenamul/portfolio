@@ -28,9 +28,10 @@ export const profile = {
     name: 'UNIDEV',
     fullName: '전국대학생게임개발동아리연합',
     items: [
-      { date: '2025.03 — 2026.02', text: '소통팀장' },
-      { date: '2026.03 — 현재', text: '회장' },
       { date: '2026.08', text: '제4회 UNICON 주최' },
+      { date: '2026.03 — 현재', text: '회장' },
+      { date: '2026.01', text: 'UNICODE 26 주최' },
+      { date: '2025.03 — 2026.02', text: '소통팀장' },
     ],
   },
 };

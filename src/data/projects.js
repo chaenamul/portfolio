@@ -182,9 +182,9 @@ export const projects = [
       { label: '전시', value: '홍익대학교 디자인컨버전스학부 제5회 졸업전시 <OVER°>' },
       { label: '기간', value: '2025.04 ~ 2025.12' },
       { label: '작업명', value: '스팀펑크카드TFT' },
-      { label: '역할', value: '[역할]' },
-      { label: '팀', value: '[팀 구성]' },
-      { label: '개발 환경', value: '[엔진 · 플랫폼]' },
+      { label: '역할', value: '기획' },
+      { label: '팀', value: '3명 — 기획 1 · 프로그래밍 1 · 아트 1' },
+      { label: '개발 환경', value: 'Unity' },
     ],
     media: [
       { src: '/images/unwound-kingdom/01-title.webp', label: '타이틀 화면' },
