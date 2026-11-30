@@ -278,7 +278,7 @@ export const projects = [
       { label: '결과', value: '완성도 부문 우수상' },
       { label: '기간', value: '2025.01 ~ 2025.02' },
       { label: '역할', value: 'PM (2025.01 – 02, 초기 2개월)' },
-      { label: '팀', value: '[팀 구성]' },
+      // { label: '팀', value: '[팀 구성]' },
       { label: '플랫폼', value: '모바일' },
     ],
     media: [
@@ -301,16 +301,7 @@ export const projects = [
         links: [
           { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.HardButton.ParryThat', desc: '현재 출시 버전' },
         ],
-        note: '갤러리의 플레이 영상에 담긴 모습 이후로는 제가 참여하지 않았다는 점 참고 부탁드립니다.',
-      },
-      {
-        title: '내가 한 일',
-        list: [
-          '기능 단위 작업 분해와 프로그래머 역할 분배',
-          '일정 변화에 맞춘 역할 재분배, 시연 · NDM 마감에서 거꾸로 짠 작업 목록 관리',
-          '마감 직전 진행 점검과 버그 목록 정리',
-          'Fun QA: 플레이 경험에서 생긴 문제를 정리하고 해결 방법 제시',
-        ],
+        note: '갤러리의 플레이 영상에 담긴 모습 이후의 변경에는 참여하지 않았습니다.',
       },
       {
         title: 'Fun QA — 플레이 문제와 개선',
