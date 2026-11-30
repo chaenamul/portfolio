@@ -5,7 +5,6 @@ const nav = [
   { id: 'about', label: '소개' },
   { id: 'projects', label: '프로젝트' },
   { id: 'unidev', label: 'UNIDEV' },
-  { id: 'contact', label: '연락처' },
 ];
 
 export default function Header() {

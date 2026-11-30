@@ -91,25 +91,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <section id="contact" className="section section--dark">
-        <div className="container stack">
-          <h2 className="h-section">연락처</h2>
-          <div className="contact-links">
-            {profile.contacts.map((c, i) =>
-              c.href ? (
-                <a key={i} href={c.href} className="button-outline" target={c.href.startsWith('http') ? '_blank' : undefined} rel="noreferrer">
-                  <Text>{c.label}</Text>
-                </a>
-              ) : (
-                <span key={i} className="button-outline">
-                  <Text>{c.label}</Text>
-                </span>
-              ),
-            )}
-          </div>
-        </div>
-      </section>
     </>
   );
 }

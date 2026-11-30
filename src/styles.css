@@ -147,11 +147,6 @@ video {
   background: var(--bg-gray);
   border-top: 1px solid var(--line);
 }
-.section--dark {
-  background: var(--ink);
-  color: #ffffff;
-  padding: 72px 0;
-}
 
 .stack {
   display: flex;
@@ -375,19 +370,6 @@ video {
 .project-head a.button-outline:hover {
   background: var(--ink);
   color: #ffffff;
-}
-.section--dark a.button-outline:hover {
-  background: #ffffff;
-  color: var(--ink);
-}
-.section--dark .todo {
-  color: #c4c4c4;
-}
-
-.contact-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
 }
 
 /* ───── 이미지 ───── */

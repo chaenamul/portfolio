@@ -175,7 +175,7 @@ export const projects = [
     // badge: ,
     summary: '스팀펑크 세계관의 덱빌딩 카드 배틀에 소속 · 직군 시너지를 더한 게임. 2025 홍익대학교 디자인컨버전스학부 졸업전시 <OVER°>에 출품했습니다.',
     tags: ['덱빌딩', '카드 배틀', '시너지'],
-    thumbnail: '',
+    thumbnail: '/images/unwound-kingdom/01-title.webp',
     oneLiner: '아군 유닛을 배치하고, 유닛마다 딸린 행동 카드로 싸우는 스팀펑크 덱빌딩 카드 게임. 같은 소속과 직군의 유닛을 모으면 시너지가 켜집니다.',
     build: 'https://drive.google.com/file/d/1I0SoGP2_LpX_Vv4NkvIl0gitJYh-OKWq/view',
     meta: [
@@ -186,22 +186,27 @@ export const projects = [
       { label: '팀', value: '[팀 구성]' },
       { label: '개발 환경', value: '[엔진 · 플랫폼]' },
     ],
-    hero: { src: '', label: '메인 스크린샷 또는 플레이 영상' },
+    media: [
+      { src: '/images/unwound-kingdom/01-title.webp', label: '타이틀 화면' },
+      { src: '/images/unwound-kingdom/02-card-select.webp', label: '카드 선택 화면' },
+      { src: '/images/unwound-kingdom/03-unit-placement.webp', label: '유닛카드 배치 화면' },
+      { src: '/images/unwound-kingdom/04-battle.webp', label: '전투 화면' },
+    ],
     sections: [
       {
         title: '개요',
         paragraphs: [
-          '왼쪽 필드에는 아군 유닛 카드를, 오른쪽 필드에는 적군을 놓고 싸웁니다. 매 턴 시간 조각(코스트) 3을 받고 카드를 뽑아, 유닛에 딸린 행동 카드와 전술 카드를 씁니다. 적군을 모두 처치하면 승리, 아군이 모두 쓰러지면 패배입니다.',
+          '왼쪽 필드에는 아군 유닛 카드를, 오른쪽 필드에는 적군을 놓고 싸웁니다. 매 턴 카드를 뽑아, 유닛에 딸린 행동 카드와 전술 카드를 씁니다. 적군을 모두 처치하면 승리, 아군이 모두 쓰러지면 패배입니다.',
           '전투 사이에는 상점에서 스킬 카드를 사거나 지우고, 주점에서 새 유닛을 영입하고, 무작위 이벤트로 유닛을 강화하며 덱을 키워 갑니다.',
         ],
-        steps: ['전투 전 배치', '턴 시작: 시간 조각 3 · 카드 뽑기', '카드 사용', '턴 종료', '승패 판정'],
+        steps: ['전투 전 배치', '턴 시작: 카드 뽑기', '카드 사용', '턴 종료', '승패 판정'],
       },
       {
         title: '핵심 설계',
         cards: [
           {
-            title: '적의 행동도 내 손패로',
-            body: '적군의 행동은 적군 행동 카드로 내 손패에 들어옵니다. 쓰면 아군이 피해를 입는 대신 시간 조각을 얻고, 손에 남아 있으면 턴을 넘길 수 없습니다. 적의 공격을 언제 받을지 고르는 것이 곧 코스트를 버는 선택이 됩니다.',
+            title: '코스트는 시간',
+            body: '적의 행동에도 코스트가 정해져 있고, 플레이어는 매 턴 적 행동 3개만큼의 코스트를 쓸 수 있습니다. 코스트는 시간을 뜻해서, 카드를 써서 코스트를 소모하다가 적의 공격 시점에 도달하면 그때 적이 공격합니다.',
           },
           {
             title: '유닛에 묶인 행동 카드',
@@ -251,13 +256,6 @@ export const projects = [
             href: 'https://docs.google.com/spreadsheets/d/1YamuIh-5mh-hBm8bmlpQ88e5XFEh1QyqOYv82_ggjMM/edit?usp=sharing',
             desc: '유닛 · 스킬 · 전술 카드와 스탯 · 시너지 · 키워드 · 스테이지 · 웨이브 · 이벤트 · 게임 문자열',
           },
-        ],
-      },
-      {
-        gallery: [
-          { src: '', label: '전투 화면' },
-          { src: '', label: '카드 일러스트' },
-          { src: '', label: '전시 현장' },
         ],
       },
     ],

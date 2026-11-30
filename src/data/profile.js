@@ -1,4 +1,4 @@
-// 홈 화면의 소개 · 이력 · UNIDEV · 연락처 내용입니다.
+// 홈 화면의 소개 · 이력 · UNIDEV 내용입니다.
 // 대괄호 [ ]로 된 부분이 아직 채워야 할 칸입니다. (화면에서도 점선으로 표시됩니다)
 // 이미지는 public/images/ 아래에 넣고 '/images/파일이름' 처럼 적으면 됩니다.
 
@@ -28,14 +28,9 @@ export const profile = {
     name: 'UNIDEV',
     fullName: '전국대학생게임개발동아리연합',
     items: [
-      { date: '[YYYY] — 현재', text: '회장' },
+      { date: '2025.03 — 2026.02', text: '소통팀장' },
+      { date: '2026.03 — 현재', text: '회장' },
       { date: '2026.08', text: '제4회 UNICON 주최' },
-      { date: '[YYYY.MM]', text: 'SEGA 채용설명회 (KOREC 공동)' },
     ],
   },
-
-  contacts: [
-    { label: '[이메일]', href: 'mailto:you@example.com' },
-    { label: '[GitHub]', href: '' },
-  ],
 };
