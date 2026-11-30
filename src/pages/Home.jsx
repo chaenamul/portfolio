@@ -32,9 +32,7 @@ export default function Home() {
 
           <div className="about__body">
             <div className="about__name">
-              <h1>
-                {profile.name} <span className="about__nickname">{profile.nickname}</span>
-              </h1>
+              <h1>{profile.name}</h1>
               <p className="about__tagline">
                 <Text>{profile.tagline}</Text>
               </p>
@@ -50,15 +48,6 @@ export default function Home() {
                 </div>
               ))}
             </dl>
-
-            <div className="stack">
-              <h2 className="h-small">소개</h2>
-              {profile.intro.map((p, i) => (
-                <p key={i} className="body-text">
-                  <Text>{p}</Text>
-                </p>
-              ))}
-            </div>
 
             <div className="about__split">
               <div className="stack">

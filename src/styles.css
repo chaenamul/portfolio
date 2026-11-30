@@ -113,11 +113,6 @@ video {
   font-size: 18px;
   text-decoration: none;
 }
-.brand-sub {
-  font-weight: 500;
-  color: #6b6b6b;
-}
-
 .nav-links {
   display: flex;
   flex-wrap: wrap;
@@ -454,11 +449,6 @@ video {
   font-weight: 700;
   letter-spacing: -0.03em;
   line-height: 1.2;
-}
-.about__nickname {
-  font-size: 0.55em;
-  font-weight: 500;
-  color: #6b6b6b;
 }
 .about__tagline {
   font-size: 18px;

@@ -4,22 +4,17 @@
 
 export const profile = {
   name: '김영진',
-  nickname: '나물',
-  tagline: '[한 줄 소개 — 예: 게임 기획자]',
-  photo: '', // 예: '/images/profile.jpg'
+  tagline: '기획 — 콘텐츠, 시스템',
+  photo: '/images/profile.webp',
 
   info: [
     { label: '학교 · 전공', value: '고려대학교 컴퓨터학과' },
     { label: '이메일', value: 'vorldhkd@gmail.com' },
   ],
 
-  intro: [
-    '[자기소개 3~4문장 — 어떤 개발자인지, 무엇을 만들어 왔는지, 지금 관심 있는 것.]',
-  ],
-
   // 최신순으로 적어 주세요.
   history: [
-    { date: '2025', text: '홍익대학교 디자인컨버전스학부 제5회 졸업전시 <OVER°> 출품 — The Unwound Kingdom' },
+    { date: '2025.12', text: '홍익대학교 디자인컨버전스학부 제5회 졸업전시 <OVER°> 출품 — The Unwound Kingdom' },
     { date: '2025.02', text: '2025 NDM 완성도 부문 우수상 — PARRY THAT' },
     { date: '2025.01', text: 'UNIJAM 3회 최우수상 — 라프의 장난감 상자' },
     { date: '2024.01', text: 'UNIJAM 2회 참가' },

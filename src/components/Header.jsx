@@ -14,7 +14,6 @@ export default function Header() {
       <nav className="container site-nav" aria-label="주요 메뉴">
         <Link to="/" className="brand">
           {profile.name}
-          <span className="brand-sub"> / {profile.nickname}</span>
         </Link>
         <div className="nav-links">
           {nav.map((item) => (
