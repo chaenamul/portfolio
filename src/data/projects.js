@@ -187,6 +187,7 @@ export const projects = [
       { label: '개발 환경', value: 'Unity' },
     ],
     media: [
+      { video: 'https://drive.google.com/file/d/1p00fXTLvl0v0J_YurbArTyTBh74BYMYE/view?usp=sharing', label: '플레이 영상' },
       { src: '/images/unwound-kingdom/01-title.webp', label: '타이틀 화면' },
       { src: '/images/unwound-kingdom/02-card-select.webp', label: '카드 선택 화면' },
       { src: '/images/unwound-kingdom/03-unit-placement.webp', label: '유닛카드 배치 화면' },
